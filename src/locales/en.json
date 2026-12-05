@@ -1,0 +1,386 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "packages": "Packages",
+    "projects": "Projects",
+    "news": "News",
+    "about": "About",
+    "contact": "Contact",
+    "startProject": "Start a Project",
+    "toggleMenu": "Toggle navigation menu",
+    "brandSub": "TECHNOLOGIES"
+  },
+  "home": {
+    "statusPill": "ELVRA Technologies • Core Capabilities",
+    "heroTitle": "Practical software, clear interfaces, and built-to-scale brand systems.",
+    "heroLead": "We help businesses launch cohesive visual identities, responsive websites, custom web applications, and mobile apps without unnecessary complexity.",
+    "heroPrimaryCta": "View Packages",
+    "heroSecondaryCta": "Explore Projects",
+    "servicesEyebrow": "What We Offer",
+    "servicesTitle": "Four Focused Service Lines",
+    "servicesAllCta": "Explore All Services",
+    "requestService": "Request Service",
+    "packagesEyebrow": "Transparent Scope Tiers",
+    "packagesTitle": "Packages Tailored to Your Stage",
+    "packagesAllCta": "More Packages & Details",
+    "projectsEyebrow": "Selected Work",
+    "projectsTitle": "Recent UI/UX & Engineering Work",
+    "projectsAllCta": "All Projects",
+    "viewCaseStudies": "View Case Studies",
+    "aboutEyebrow": "About ELVRA Technologies",
+    "aboutTitle": "Built with Engineering Discipline",
+    "aboutAllCta": "More About Us",
+    "newsEyebrow": "Updates & Insights",
+    "newsTitle": "Latest News",
+    "newsAllCta": "All News",
+    "readMore": "Read More",
+    "prevSlide": "Previous slide",
+    "nextSlide": "Next slide",
+    "ctaEyebrow": "Get In Touch",
+    "ctaTitle": "Tell us what you are building.",
+    "ctaDescription": "Share your goals, timeline, and required service so we can propose a clear next step—typically within 1 business day.",
+    "ctaPrimary": "Start a Project",
+    "ctaSecondary": "Compare Packages",
+    "faqEyebrow": "FAQs",
+    "faqTitle": "Frequently Asked Questions",
+    "faqSubtitle": "Clear answers about our workflow, timelines, and deliverables."
+  },
+  "servicesPage": {
+    "eyebrow": "Services & UI/UX Workflow",
+    "title": "Clear deliverables across design and engineering.",
+    "lead": "Every engagement follows structured UI/UX wireframing, clean visual systems, and maintainable implementation."
+  },
+  "packagesPage": {
+    "eyebrow": "Transparent Scope Tiers",
+    "title": "Packages tailored to your current stage.",
+    "lead": "Start with a focused identity or website package, or scale into a full custom web or mobile build."
+  },
+  "projectsPage": {
+    "eyebrow": "Case Studies & Portfolio",
+    "title": "Selected projects across our four core services.",
+    "lead": "Filter by service category to inspect how UI/UX structure and technical execution solve real workflows.",
+    "allFilter": "All Projects"
+  },
+  "newsPage": {
+    "eyebrow": "News & Product Updates",
+    "title": "Latest releases, engineering notes, and studio news.",
+    "lead": "Follow our newest launches, design system milestones, and technical insights across web, mobile, and brand systems.",
+    "allFilter": "All News",
+    "readMore": "Read Full Update",
+    "readLess": "Show Less"
+  },
+  "heroSlides": [
+    {
+      "pill": "ELVRA Technologies • Core Capabilities",
+      "title": "Practical software, clear interfaces, and built-to-scale brand systems.",
+      "lead": "We help businesses launch cohesive visual identities, responsive websites, custom web applications, and mobile apps without unnecessary complexity.",
+      "primaryCta": "View Packages",
+      "primaryHref": "/packages",
+      "secondaryCta": "Explore Projects",
+      "secondaryHref": "/projects",
+      "image": "/images/project-operations.jpg",
+      "imageAlt": "ELVRA Technologies dark-mode digital product and analytics interface"
+    },
+    {
+      "pill": "Web & Mobile Engineering",
+      "title": "Role-based portals, fast websites, and connected mobile apps.",
+      "lead": "From multi-branch inventory dashboards to field companion apps, we build reliable architectures backed by clean UI/UX.",
+      "primaryCta": "Explore Services",
+      "primaryHref": "/services",
+      "secondaryCta": "Start a Project",
+      "secondaryHref": "/contact",
+      "image": "/images/project-website.jpg",
+      "imageAlt": "Responsive B2B corporate website displayed on a minimal laptop"
+    },
+    {
+      "pill": "Brand & UI Design Systems",
+      "title": "Consistent visual identities engineered for digital products.",
+      "lead": "Logo marks, color tokens, typography scales, and reusable component kits that keep every screen unified.",
+      "primaryCta": "View Brand Work",
+      "primaryHref": "/projects",
+      "secondaryCta": "Request Graphic Service",
+      "secondaryHref": "/contact?service=Graphic%20Service",
+      "image": "/images/project-brand.jpg",
+      "imageAlt": "Modular geometric brand identity system and color tokens"
+    }
+  ],
+  "news": [
+    {
+      "id": "elvra-ui-system-v2",
+      "category": "Design",
+      "categoryLabel": "Design",
+      "date": "December 2026",
+      "title": "ELVRA Launches Bilingual Dark & Light UI Token Kit",
+      "summary": "Our updated component library now ships with full RTL/LTR support and dual dark/light color tokens out of the box.",
+      "details": "Designed for fast-moving product teams, the v2 token kit unifies spacing, typography, and accessible contrast ratios across both English and Arabic interfaces while cutting frontend handoff time.",
+      "image": "/images/project-brand.jpg",
+      "imageAlt": "ELVRA UI token system and geometric brand kit"
+    },
+    {
+      "id": "multi-branch-ops-release",
+      "category": "Product Launch",
+      "categoryLabel": "Product Launch",
+      "date": "November 2026",
+      "title": "Multi-Branch Operations Portal Goes Live for Regional Teams",
+      "summary": "Replacing manual spreadsheets with real-time stock visibility, approval queues, and automated branch reporting.",
+      "details": "The new web platform consolidates inventory movements across branches into a single role-based dashboard, reducing order approval bottlenecks and improving daily stock accuracy.",
+      "image": "/images/project-operations.jpg",
+      "imageAlt": "Multi-branch operations analytics dashboard"
+    },
+    {
+      "id": "field-companion-sync",
+      "category": "Engineering",
+      "categoryLabel": "Engineering",
+      "date": "October 2026",
+      "title": "Offline-Ready Sync Architecture for Field Inspection Apps",
+      "summary": "How our mobile engineering workflow ensures field checklists and photo logs sync reliably on unstable connections.",
+      "details": "Using queued background mutations and lightweight payload compression, field teams can complete inspections anywhere and automatically reconcile updates once back online.",
+      "image": "/images/project-mobile.jpg",
+      "imageAlt": "Field inspection mobile app interface"
+    },
+    {
+      "id": "b2b-portal-speed",
+      "category": "Engineering",
+      "categoryLabel": "Engineering",
+      "date": "September 2026",
+      "title": "Structuring High-Conversion B2B Service & Training Websites",
+      "summary": "Key layout and performance patterns we apply to turn complex service catalogs into clear user journeys.",
+      "details": "By pairing static prerendering with clear service-to-inquiry routing, B2B visitors find the right package or training track in fewer clicks.",
+      "image": "/images/project-website.jpg",
+      "imageAlt": "B2B corporate website mockup"
+    }
+  ],
+  "aboutPage": {
+    "eyebrow": "About ELVRA Technologies",
+    "title": "Built with engineering discipline and practical UI/UX.",
+    "lead": "ELVRA Technologies focuses on four core areas—Graphic Service, Web Applications, Websites, and Mobile Applications—giving clients reliable execution from concept to production."
+  },
+  "contactPage": {
+    "eyebrow": "Get In Touch",
+    "title": "Tell us what you are building.",
+    "lead": "Share your goals, timeline, and required service so we can propose a clear next step.",
+    "formTitle": "Project Inquiry Form",
+    "nameLabel": "Full Name",
+    "namePlaceholder": "Your name",
+    "emailLabel": "Email Address",
+    "emailPlaceholder": "name@company.com",
+    "serviceLabel": "Service",
+    "packageLabel": "Package (Optional)",
+    "packagePlaceholder": "Select a package...",
+    "detailsLabel": "Project Details",
+    "detailsPlaceholder": "Describe your scope, key features, and target timeline...",
+    "submitBtn": "Send Inquiry",
+    "submittedStatus": "Inquiry recorded locally. Connect your backend endpoint or email handler to receive submissions live.",
+    "channelsTag": "Direct Channels",
+    "channelsTitle": "ELVRA Technologies",
+    "channelsDescription": "Reach out for custom quotes, package selection, or UI/UX and development consultations.",
+    "channelsList": [
+      "Email: hello@elvratech.example",
+      "Services: Graphic Service, Web Applications, Websites, Mobile Applications",
+      "Typical initial response: within 1 business day"
+    ],
+    "followUs": "Connect on Social Media"
+  },
+  "footer": {
+    "tagline": "Practical software, clear interfaces, and built-to-scale brand systems across Graphic Service, Web Applications, Websites, and Mobile Applications.",
+    "socialLabel": "Social media links",
+    "linksTitle": "Pages",
+    "contactTitle": "Contact & Address",
+    "email": "hello@elvratech.example",
+    "phone": "+20 100 000 0000",
+    "address": "Smart Village, Building B14, Giza, Egypt",
+    "copyright": "© 2026 ELVRA Technologies. All rights reserved."
+  },
+  "services": [
+    {
+      "id": "Graphic Service",
+      "tag": "01 • Graphic Service",
+      "shortTag": "Graphic Service",
+      "title": "Graphic Service",
+      "shortTitle": "Brand & Visual Assets",
+      "shortDescription": "Logos, color systems, typography guidelines, pitch decks, and marketing creatives built for consistency.",
+      "description": "Visual identity and design collateral crafted to stay sharp across digital screens and print.",
+      "features": [
+        "Logo mark, wordmark, and usage variations",
+        "Color palette, typography hierarchy, and UI design tokens",
+        "Social media templates, banners, and presentation decks"
+      ],
+      "ctaLabel": "Request Graphic Service",
+      "image": "/images/project-brand.jpg",
+      "imageAlt": "Modular geometric brand identity system and color tokens"
+    },
+    {
+      "id": "Web Application",
+      "tag": "02 • Web Application",
+      "shortTag": "Web Application",
+      "title": "Web Application",
+      "shortTitle": "Custom Web Systems",
+      "shortDescription": "Role-based dashboards, operational portals, REST APIs, and scalable business workflows.",
+      "description": "Tailored web platforms built for internal operations, client portals, and data-driven workflows.",
+      "features": [
+        "User flow mapping, interactive UI prototypes, and dashboards",
+        "Authentication, permissions, and modular backend architecture",
+        "Database schema design, reporting, and API integrations"
+      ],
+      "ctaLabel": "Request Web Application",
+      "image": "/images/project-operations.jpg",
+      "imageAlt": "Dark-mode operations and inventory analytics web application dashboard"
+    },
+    {
+      "id": "Websites",
+      "tag": "03 • Websites",
+      "shortTag": "Websites",
+      "title": "Websites",
+      "shortTitle": "Company & Product Sites",
+      "shortDescription": "Fast, responsive, SEO-ready websites designed around clear user journeys and conversion goals.",
+      "description": "Modern corporate, service, and landing websites focused on clarity, speed, and mobile usability.",
+      "features": [
+        "Responsive layout system for desktop, tablet, and mobile",
+        "Clear service architecture, lead forms, and inquiry routing",
+        "Performance optimization and clean semantic structure"
+      ],
+      "ctaLabel": "Request a Website",
+      "image": "/images/project-website.jpg",
+      "imageAlt": "Responsive B2B corporate website displayed on a minimal laptop"
+    },
+    {
+      "id": "Mobile Applications",
+      "tag": "04 • Mobile Applications",
+      "shortTag": "Mobile Applications",
+      "title": "Mobile Applications",
+      "shortTitle": "iOS & Android Apps",
+      "shortDescription": "Clean mobile interfaces, smooth navigation, and reliable API integration for daily user engagement.",
+      "description": "Intuitive mobile apps designed for focused tasks, fast navigation, and dependable backend sync.",
+      "features": [
+        "Mobile-first UX flows and screen-by-screen UI design",
+        "Push notifications, profile management, and live data sync",
+        "Store-ready assets, testing support, and handover documentation"
+      ],
+      "ctaLabel": "Request a Mobile App",
+      "image": "/images/project-mobile.jpg",
+      "imageAlt": "Field inspection and task companion mobile app interface"
+    }
+  ],
+  "packages": [
+    {
+      "id": "Brand & Web Presence",
+      "tag": "Starter",
+      "title": "Brand & Web Presence",
+      "description": "Ideal for new businesses launching their visual identity and a clean company website.",
+      "features": [
+        "Logo system + color & typography guide",
+        "Responsive multi-section website + UI/UX",
+        "Contact & project inquiry setup",
+        "Source files and launch handover"
+      ],
+      "ctaLabel": "Choose Starter",
+      "featured": false
+    },
+    {
+      "id": "Web App & UI System",
+      "tag": "Growth • Most Popular",
+      "title": "Web App & UI System",
+      "description": "Built for teams needing a custom web application, admin panel, and unified design system.",
+      "features": [
+        "Complete UI/UX wireframes & interactive prototype",
+        "Custom web application + role-based access",
+        "Reusable UI components & graphic assets",
+        "Deployment & post-launch bug support"
+      ],
+      "ctaLabel": "Choose Growth",
+      "featured": true
+    },
+    {
+      "id": "Full Product Suite",
+      "tag": "Scale",
+      "title": "Full Product Suite",
+      "description": "End-to-end delivery combining brand identity, web platform, and mobile application.",
+      "features": [
+        "Full brand kit + graphic service bundle",
+        "Web application + mobile app connected to shared API",
+        "Custom workflows, analytics, and documentation",
+        "Dedicated milestone roadmap & priority support"
+      ],
+      "ctaLabel": "Choose Scale",
+      "featured": false
+    }
+  ],
+  "projects": [
+    {
+      "category": "Web Application",
+      "categoryLabel": "Web Application",
+      "title": "Multi-Branch Operations & Stock Dashboard",
+      "description": "Centralized web system replacing manual spreadsheets with live inventory tracking, approval queues, and branch exports.",
+      "outcome": "Outcome: Faster order processing & unified branch visibility",
+      "image": "/images/project-operations.jpg",
+      "imageAlt": "Multi-branch operations and stock dashboard interface"
+    },
+    {
+      "category": "Graphic Service",
+      "categoryLabel": "Graphic Service",
+      "title": "ELVRA Core Matrix Brand Identity",
+      "description": "Geometric brand mark, dark/light tokens, typography hierarchy, and marketing kit built for scalability.",
+      "outcome": "Outcome: Consistent visual system across web, social, and decks",
+      "image": "/images/project-brand.jpg",
+      "imageAlt": "ELVRA Core Matrix geometric brand identity and design tokens"
+    },
+    {
+      "category": "Websites",
+      "categoryLabel": "Websites",
+      "title": "B2B Service & Training Portal",
+      "description": "Structured service catalog, clear course/program breakdowns, and direct inquiry flows designed for high readability.",
+      "outcome": "Outcome: Cleaner navigation & higher qualified inquiries",
+      "image": "/images/project-website.jpg",
+      "imageAlt": "B2B service and training web portal on laptop"
+    },
+    {
+      "category": "Mobile Applications",
+      "categoryLabel": "Mobile Applications",
+      "title": "Field Inspection & Task Mobile App",
+      "description": "Mobile companion app allowing field staff to log visits, attach photos, and sync status updates seamlessly.",
+      "outcome": "Outcome: Reduced reporting delays & clearer daily tracking",
+      "image": "/images/project-mobile.jpg",
+      "imageAlt": "Field inspection and task mobile app on smartphone"
+    }
+  ],
+  "principles": [
+    {
+      "tag": "Clarity First",
+      "title": "Structured UI/UX",
+      "description": "We prioritize intuitive layouts, readable typography, and clear user actions over visual clutter."
+    },
+    {
+      "tag": "Maintainable Code",
+      "title": "Scalable Architecture",
+      "description": "Clean modules, predictable data flows, and organized assets so your product can grow without rewrites."
+    },
+    {
+      "tag": "Direct Collaboration",
+      "title": "Transparent Milestones",
+      "description": "Clear scope definitions, regular progress check-ins, and complete handover of files and code."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What services does ELVRA Technologies provide?",
+      "answer": "We focus on four core lines: Graphic Service (brand identity & visual assets), Websites, Custom Web Applications, and Mobile Applications for iOS and Android."
+    },
+    {
+      "question": "How do I choose between a package and a custom quote?",
+      "answer": "Our Starter, Growth, and Scale packages cover the most common launch stages. If you have custom workflows, integrations, or specific timelines, share them in the Contact form and we will tailor a scope for you."
+    },
+    {
+      "question": "What is the typical timeline to launch?",
+      "answer": "Brand kits and company websites typically take 1–3 weeks, while custom web applications and mobile apps are delivered in structured milestones over 4–10 weeks depending on scope."
+    },
+    {
+      "question": "Do you build bilingual Arabic (RTL) and English (LTR) products?",
+      "answer": "Yes. We design and engineer interfaces with full RTL/LTR layout support, dark and light themes, and clean localization files so your product works seamlessly in both languages."
+    },
+    {
+      "question": "What do we receive when the project is completed?",
+      "answer": "You receive full handover of source files, design tokens, organized code repositories, deployment support, and clear documentation for your team."
+    }
+  ]
+}
