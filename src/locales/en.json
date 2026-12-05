@@ -345,7 +345,7 @@
     }
   ],
   "principles": [
-    {
+    { 
       "tag": "Clarity First",
       "title": "Structured UI/UX",
       "description": "We prioritize intuitive layouts, readable typography, and clear user actions over visual clutter."
